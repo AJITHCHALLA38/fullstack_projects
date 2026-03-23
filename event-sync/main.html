@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Real-Time Order Sync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- ================= USER DASHBOARD ================= -->
+    <div class="dashboard">
+
+        <div class="header-title">User Dashboard</div>
+
+        <div class="card">
+
+            <h3>Place Order</h3>
+
+            <input type="text" id="customer" placeholder="Customer Name">
+            <input type="text" id="product" placeholder="Product Name">
+
+            <button onclick="createOrder()">Place Order</button>
+
+            <h3>Orders</h3>
+            <div id="orders"></div>
+
+        </div>
+    </div>
+
+
+
+    <!-- ================= ADMIN DASHBOARD ================= -->
+    <div class="dashboard">
+
+        <div class="header-title">Admin Dashboard</div>
+
+        <div class="card">
+
+            <!-- ======= STATISTICS SECTION ======= -->
+            <div class="stats">
+                
+                <div class="stat-card total">
+                    <h4>Total Orders</h4>
+                    <p id="totalCount">0</p>
+                </div>
+
+                <div class="stat-card pending">
+                    <h4>Pending</h4>
+                    <p id="pendingCount">0</p>
+                </div>
+
+                <div class="stat-card shipped">
+                    <h4>Shipped</h4>
+                    <p id="shippedCount">0</p>
+                </div>
+
+                <div class="stat-card delivered">
+                    <h4>Delivered</h4>
+                    <p id="deliveredCount">0</p>
+                </div>
+
+            </div>
+            <!-- ======= END STATISTICS ======= -->
+
+
+            <h3>Order List</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Customer</th>
+                        <th>Product</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="adminOrders">
+                    <!-- Dynamic rows from JS -->
+                </tbody>
+            </table>
+
+            <!-- Success Message -->
+            <div class="success" id="successMsg">
+                ✔ Updated successfully!
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

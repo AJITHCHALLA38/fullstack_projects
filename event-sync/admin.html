@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+    <h2>Admin Order Management</h2>
+
+    <h3>Order List</h3>
+    <div id="adminOrders"></div>
+
+    <h3>Update Status</h3>
+    <input type="number" id="orderId" placeholder="Order ID">
+    <select id="newStatus">
+        <option value="Pending">Pending</option>
+        <option value="Shipped">Shipped</option>
+        <option value="Delivered">Delivered</option>
+    </select>
+
+    <button onclick="updateStatus()">Update Status</button>
+
+    <p id="message"></p>
+
+</div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

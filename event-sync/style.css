@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #dfe6ee;
+}
+
+/* Main Layout */
+.wrapper {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 40px;
+}
+
+.dashboard {
+    width: 45%;
+}
+
+/* Header */
+.header-title {
+    background: #3b5f8a;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #2f5fa7;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e3f73;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th, table td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+/* SUCCESS MESSAGE */
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    display: none;
+}
+
+/* ============================= */
+/* STATISTICS CARDS DESIGN */
+/* ============================= */
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.stat-card {
+    flex: 1;
+    padding: 15px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.stat-card h4 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.stat-card p {
+    font-size: 22px;
+    margin: 8px 0 0 0;
+}
+
+/* Different Colors */
+.total { background: #2f5fa7; }
+.pending { background: #f39c12; }
+.shipped { background: #3498db; }
+.delivered { background: #2ecc71; }
